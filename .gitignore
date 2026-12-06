@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+coverage/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# AWS credentials
+.aws/
+credentials
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+
+# AWS CDK
+cdk.out/
+
+# Supabase temporary files
+supabase/.temp/
+supabase/.branches/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.vite/
